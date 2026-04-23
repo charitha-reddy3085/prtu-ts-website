@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>PRTU TS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="nav">
+  <div class="logo">PRTU TS</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="news.html">News</a>
+    <a href="events.html">Events</a>
+    <a href="resources.html">Resources</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="profiles">
+    <div class="profile"></div>
+    <div class="profile"></div>
+    <div class="profile"></div>
+  </div>
+  <button class="btn">Learn more</button>
+</section>
+
+<h2 class="title">WELCOME TO PRTU TS</h2>
+
+<section class="grid">
+  <div class="box">MEMBERS</div>
+  <div class="box">COMMITTEES</div>
+  <div class="box">RESOURCES</div>
+  <div class="box">EVENTS</div>
+</section>
+
+<section class="news">
+  <h2>LATEST NEWS</h2>
+  <p>Aug 3, 2025</p>
+  <p>Lorem ipsum text here...</p>
+  <a href="news.html">VIEW ALL NEWS</a>
+</section>
+
+</body>
+</html>
